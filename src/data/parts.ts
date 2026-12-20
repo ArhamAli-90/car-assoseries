@@ -186,7 +186,7 @@ export const SPARE_PARTS: SparePart[] = [
       { make: "Honda", model: "Civic / CR-V", yearFrom: 2015, yearTo: 2024, engineCode: "K24 / R18" },
       { make: "Suzuki", model: "Cultus / WagonR", yearFrom: 2017, yearTo: 2025, engineCode: "K10B" },
     ],
-    symptoms: ["overheating", "coolant leak", "whining noise", "temperature gauge high", "steam"],
+    symptoms: ["overheating", "coolant leak", "whining noise", "temperature gauge high", "steem"],
     keywords: ["water pump", "coolant", "overheat", "radiator", "thermostat", "impeller"],
   },
   {
