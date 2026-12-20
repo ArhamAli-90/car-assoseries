@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#EBEEF3"/>
+    </radialGradient>
+    <linearGradient id="steelPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- MLS Cylinder Head Gasket silhouette -->
+  <rect x="118" y="135" width="320" height="330" rx="22" fill="url(#steelPlate)" stroke="#334155" stroke-width="3"/>
+  <!-- 4 Cylinder bores -->
+  <circle cx="195" cy="220" r="46" fill="#EBEEF3" stroke="#1E293B" stroke-width="5"/>
+  <circle cx="295" cy="220" r="46" fill="#EBEEF3" stroke="#1E293B" stroke-width="5"/>
+  <circle cx="195" cy="365" r="46" fill="#EBEEF3" stroke="#1E293B" stroke-width="5"/>
+  <circle cx="295" cy="365" r="46" fill="#EBEEF3" stroke="#1E293B" stroke-width="5"/>
+  <!-- Coolant & oil passages -->
+  <g fill="#EBEEF3" stroke="#475569" stroke-width="2">
+    <circle cx="145" cy="165" r="9"/><circle cx="245" cy="160" r="9"/><circle cx="345" cy="160" r="9"/><circle cx="408" cy="165" r="9"/>
+    <circle cx="145" cy="435" r="9"/><circle cx="245" cy="440" r="9"/><circle cx="345" cy="440" r="9"/><circle cx="408" cy="435" r="9"/>
+    <circle cx="385" cy="240" r="14"/><circle cx="385" cy="345" r="14"/>
+  </g>
+  <!-- Valve stem seals & copper exhaust gaskets on right -->
+  <g fill="#1E293B" stroke="#475569" stroke-width="2">
+    <circle cx="515" cy="172" r="20"/><circle cx="575" cy="172" r="20"/><circle cx="635" cy="172" r="20"/>
+    <circle cx="515" cy="232" r="20"/><circle cx="575" cy="232" r="20"/><circle cx="635" cy="232" r="20"/>
+    <circle cx="515" cy="172" r="9" fill="#EBEEF3"/><circle cx="575" cy="172" r="9" fill="#EBEEF3"/><circle cx="635" cy="172" r="9" fill="#EBEEF3"/>
+    <circle cx="515" cy="232" r="9" fill="#EBEEF3"/><circle cx="575" cy="232" r="9" fill="#EBEEF3"/><circle cx="635" cy="232" r="9" fill="#EBEEF3"/>
+  </g>
+  <!-- Manifold gaskets -->
+  <rect x="492" y="295" width="170" height="62" rx="18" fill="none" stroke="#B45309" stroke-width="8"/>
+  <rect x="492" y="388" width="170" height="62" rx="18" fill="none" stroke="#334155" stroke-width="8"/>
+  <circle cx="536" cy="326" r="14" fill="#EBEEF3" stroke="#B45309" stroke-width="3"/>
+  <circle cx="618" cy="326" r="14" fill="#EBEEF3" stroke="#B45309" stroke-width="3"/>
+  <circle cx="536" cy="419" r="14" fill="#EBEEF3" stroke="#334155" stroke-width="3"/>
+  <circle cx="618" cy="419" r="14" fill="#EBEEF3" stroke="#334155" stroke-width="3"/>
+</svg>

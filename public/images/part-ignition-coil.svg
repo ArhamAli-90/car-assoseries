@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#EBEEF3"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="darkBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="45%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="485" rx="200" ry="32" fill="url(#shadow)"/>
+  <!-- Coil pack shaft -->
+  <rect x="355" y="255" width="90" height="190" rx="18" fill="url(#rubber)" stroke="#475569" stroke-width="2"/>
+  <rect x="348" y="390" width="104" height="62" rx="12" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <!-- Heat sink fins -->
+  <g stroke="#475569" stroke-width="3">
+    <line x1="360" y1="295" x2="440" y2="295"/><line x1="360" y1="315" x2="440" y2="315"/>
+    <line x1="360" y1="335" x2="440" y2="335"/><line x1="360" y1="355" x2="440" y2="355"/>
+  </g>
+  <!-- Top coil head -->
+  <path d="M270 155 C270 132 290 116 314 116 H486 C510 116 530 132 530 155 V252 C530 272 514 286 494 286 H306 C286 286 270 272 270 252 Z" fill="url(#darkBody)" stroke="#475569" stroke-width="2.5"/>
+  <!-- Mounting ear & aluminum bushing -->
+  <path d="M210 168 H280 V232 H210 C192 232 180 218 180 200 C180 182 192 168 210 168 Z" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <circle cx="215" cy="200" r="16" fill="#CBD5E1" stroke="#64748B" stroke-width="3"/>
+  <circle cx="215" cy="200" r="8" fill="#EBEEF3"/>
+  <!-- Weatherpack 4-pin connector housing -->
+  <rect x="515" y="160" width="95" height="78" rx="10" fill="#111827" stroke="#475569" stroke-width="2"/>
+  <!-- Brass pins -->
+  <rect x="572" y="176" width="24" height="8" rx="2" fill="url(#brass)"/>
+  <rect x="572" y="195" width="24" height="8" rx="2" fill="url(#brass)"/>
+  <rect x="572" y="214" width="24" height="8" rx="2" fill="url(#brass)"/>
+  <!-- Cobalt epoxy seal ring -->
+  <rect x="310" y="138" width="180" height="58" rx="10" fill="#0F172A" stroke="#4F46E5" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="400" cy="458" r="14" fill="url(#brass)" stroke="#92400E" stroke-width="2"/>
+</svg>

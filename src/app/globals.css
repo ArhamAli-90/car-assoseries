@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --bg-outer: #1a212b;
+  --bg-canvas: #eaedf3;
+  --surface-card: #f6f8fb;
+  --surface-elevated: #ffffff;
+  --surface-muted: #e5eaf1;
+  --ink-primary: #11161d;
+  --ink-secondary: #535d6e;
+  --ink-muted: #7b8494;
+  --accent-indigo: #4f46e5;
+  --accent-indigo-soft: #6366f1;
+  --border-subtle: rgba(17, 22, 29, 0.08);
+  --border-strong: rgba(17, 22, 29, 0.14);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: auto;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: var(--bg-canvas);
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(79, 70, 229, 0.045), transparent 36%),
+      radial-gradient(circle at 88% 45%, rgba(17, 22, 29, 0.035), transparent 40%),
+      repeating-linear-gradient(
+        -45deg,
+        rgba(17, 22, 29, 0.018) 0px,
+        rgba(17, 22, 29, 0.018) 1px,
+        transparent 1px,
+        transparent 22px
+      );
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active [role="button"],
+  body.custom-cursor-active input,
+  body.custom-cursor-active select,
+  body.custom-cursor-active textarea {
+    cursor: none !important;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+  letter-spacing: -0.025em;
+}
+
+.font-mono-spec {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Subtle engineering hatch surface inside cards */
+.engineering-panel {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow:
+    0 1px 2px rgba(17, 22, 29, 0.03),
+    0 20px 50px -24px rgba(17, 22, 29, 0.08);
+}
+
+.engineering-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(17, 22, 29, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 22, 29, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e6ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9aa4b4;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 24s linear infinite;
+}
